@@ -1,0 +1,16 @@
+[project]
+name = "genaimodule-session7"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain-community>=0.4.1",
+    "langchain-openai>=1.0.2",
+    "langchain-text-splitters>=1.0.0",
+    "newspaper3k>=0.2.8",
+    "openai>=2.7.1",
+    "pandas>=2.3.3",
+    "python-dotenv>=1.2.1",
+    "trafilatura>=2.0.0",
+]
